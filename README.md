@@ -7,7 +7,7 @@ A simple Python program that generates a secure random password. You can choose 
 - Customisable length
 - Optionally include numbers and symbols
 - Multiple password generation in one session
-- Automatically add generated password to clipboard
+- Automatically add generated password to clipboard (Using Pyperclip)
 
 ## How to run
 1. Clone repository:
@@ -20,7 +20,7 @@ git clone https://github.com/mystikzxc/password-generator.git
 pip install pyperclip
 ```
 
-32. Run the program:
+3. Run the program:
 ```bash
 python main.py
 ```

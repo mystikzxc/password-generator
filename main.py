@@ -30,23 +30,29 @@ def generate_password(pass_length, use_numbers, use_symbols):
 
 # Main function with loop to get user input and generate password
 def main():
-
-    use_numbers = ""
-    use_symbols = ""
-    
     while True:
-        try:
-            pass_length = int(input("Enter password length: "))
-        except ValueError:
-            print("Please enter a number")
 
-        # Loop until correct input for use numbers
-        while use_numbers != "y" and use_numbers != "n":
+        # Loop until password length is a number
+        while True:
+            try:
+                pass_length = int(input("Enter password length: "))
+                break
+            except ValueError:
+                print("Please enter a number")
+
+        # Loop until correct input for use_numbers
+        while True:
             use_numbers = input("Include numbers? [y/n]: ").lower()
+            if use_numbers == "y" or use_numbers == "n":
+                break
+            print("Please use [y/n]")
 
-        # Loop until correct input for use symbols
-        while use_symbols != "y" and use_symbols != "n":
+        # Loop until correct input for use_symbols
+        while True:
             use_symbols = input("Include symbols? [y/n]: ").lower()
+            if use_symbols == "y" or use_symbols == "n":
+                break
+            print("Please use [y/n]")
 
         generate_password(pass_length, use_numbers, use_symbols)
 

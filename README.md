@@ -15,7 +15,12 @@ A simple Python program that generates a secure random password. You can choose 
 git clone https://github.com/mystikzxc/password-generator.git
 ```
 
-2. Run the program:
+2. Install Pyperclip module
+```bash
+pip install pyperclip
+```
+
+32. Run the program:
 ```bash
 python main.py
 ```
